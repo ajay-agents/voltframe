@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- TODO before launch: every mailto:hello@yourdomain.com link below is a placeholder — replace with your real inbox (search-and-replace "hello@yourdomain.com"), or swap for a Calendly/Cal.com embed once you have one. -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voltframe — AI Integration, Website Revamps &amp; Social Growth</title>
+    <meta name="description" content="Voltframe integrates AI into your business, revamps your website, and runs your social media marketing — so your brand grows while you sleep.">
+    <meta name="theme-color" content="#C9701A">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="apple-touch-icon" href="favicon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo" aria-label="Voltframe Home">
+                <span class="nav-logo-mark">
+                    <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 1 2 10h5l-1 5 7-9H8l1-5Z" fill="#111"/>
+                    </svg>
+                </span>
+                Voltframe
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#metrics">Results</a></li>
+                <li><a href="#engine">Services</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="mailto:hello@yourdomain.com?subject=I%27d%20like%20a%20free%20audit" class="btn-acid">Discovery call</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== SECTION 1: HERO ===== -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-copy">
+                <p class="hero-eyebrow reveal"><span class="hero-eyebrow-dot"></span>AI &middot; Website &middot; Social</p>
+                <h1 class="reveal">Your business should <span class="accent-word">run itself</span> while you sleep</h1>
+                <p class="hero-sub reveal">Voltframe integrates the AI, rebuilds the site, and runs the social content — so you stop losing customers to slow pages and silent DMs.</p>
+                <div class="hero-actions reveal">
+                    <a href="mailto:hello@yourdomain.com?subject=I%27d%20like%20a%20free%20audit" class="btn-acid">
+                        Discovery call
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                    <a href="#engine" class="btn-ghost">See What's Included</a>
+                </div>
+            </div>
+            <div class="hero-stack" aria-hidden="true">
+                <div class="hero-stack-glow"></div>
+                <div class="hero-stack-card c1 reveal">
+                    <span class="hero-stack-label">AI</span>
+                    <div class="mini-chat">
+                        <div class="mini-chat-bubble user">Are you open today?</div>
+                        <div class="mini-chat-bubble ai">Yes, till 8pm ✅</div>
+                    </div>
+                </div>
+                <div class="hero-stack-card c2 reveal">
+                    <span class="hero-stack-label">Website</span>
+                    <div class="mini-browser">
+                        <div class="mini-browser-bar"><span></span><span></span><span></span></div>
+                        <div class="mini-browser-nav"></div>
+                        <div class="mini-browser-hero"></div>
+                        <div class="mini-browser-row">
+                            <div class="mini-browser-cta"></div>
+                            <span></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-stack-card c3 reveal">
+                    <span class="hero-stack-label">Social</span>
+                    <div class="mini-social">
+                        <div class="mini-social-thumb">
+                            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><circle cx="8.5" cy="10" r="1.4"></circle><path d="M21 16l-5.5-5.5-4 4-3-3-5.5 5.5"></path></svg>
+                        </div>
+                        <div class="mini-social-stats">
+                            <div class="mini-social-stat">
+                                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7-4.2-9.3-8.4C1 8.7 3 5.5 6.3 5.5c2 0 3.4 1.1 3.9 2.4.5-1.3 2-2.4 3.9-2.4 3.3 0 5.3 3.2 3.6 6.6C19 16.3 12 20.5 12 20.5Z"></path></svg>
+                                2.4k likes
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TRUST STRIP ===== -->
+    <section class="trust-strip">
+        <div class="container">
+            <p class="reveal">Built for brands in <span>Retail</span> · <span>Salons &amp; Spas</span> · <span>Real Estate</span> · <span>Clinics</span> · <span>Restaurants</span> · <span>D2C</span></p>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 2: RESULTS ===== -->
+    <section class="metrics" id="metrics">
+        <div class="container">
+            <p class="metrics-label reveal">Why brands are starting with Voltframe</p>
+            <div class="metrics-grid">
+                <div class="metric-item reveal">
+                    <div class="metric-number"><span class="metric-highlight">&lt;10</span><span class="metric-unit">s</span></div>
+                    <p class="metric-desc">Target AI response time on every channel, day or night</p>
+                </div>
+                <div class="metric-item reveal">
+                    <div class="metric-number">2–3<span class="metric-unit">wk</span></div>
+                    <p class="metric-desc">From kickoff call to a live website, chatbot, and content calendar</p>
+                </div>
+                <div class="metric-item reveal">
+                    <div class="metric-number">1<span class="metric-unit"> team</span></div>
+                    <p class="metric-desc">Your AI, website, and social — planned and run by one team, not three vendors</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 3: THE SYSTEM — BENTO GRID ===== -->
+    <section class="engine" id="engine">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-tag">The System</p>
+                <h2 class="section-title">Three systems. One growth engine.</h2>
+            </div>
+            <div class="bento-grid">
+                <div class="card bento-card reveal">
+                    <div class="bento-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 4 14h6l-1 7 9-11h-6l1-7Z"/></svg>
+                    </div>
+                    <h3>AI Integration That Actually Helps</h3>
+                    <p>Chatbots, lead qualification, and workflow automations trained on your products, FAQs, and tone of voice — wired into your site, CRM, and socials so nothing slips through.</p>
+                    <div class="bento-card-visual">
+                        <div class="mini-chat">
+                            <div class="mini-chat-bubble user">Are you open on Sundays?</div>
+                            <div class="mini-chat-row">
+                                <div class="mini-chat-avatar">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 4 14h6l-1 7 9-11h-6l1-7Z"/></svg>
+                                </div>
+                                <div>
+                                    <div class="mini-chat-bubble ai">Yes, 10am–6pm! Want to book a slot? ✅</div>
+                                    <div class="mini-chat-meta"><span class="mini-chat-dot"></span>Replied in 6s</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card bento-card reveal">
+                    <div class="bento-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                    </div>
+                    <h3>Website Revamps Built to Convert</h3>
+                    <p>A fast, modern site rebuilt around conversion — not just a fresh coat of paint. Mobile-first, SEO-ready, and wired to your AI from day one.</p>
+                    <div class="bento-card-visual">
+                        <div class="mini-browser">
+                            <div class="mini-browser-bar"><span></span><span></span><span></span></div>
+                            <div class="mini-browser-nav"></div>
+                            <div class="mini-browser-hero"></div>
+                            <div class="mini-browser-row">
+                                <div class="mini-browser-cta"></div>
+                                <span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card bento-card reveal">
+                    <div class="bento-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20V10M12 20V4M18 20v-7"/></svg>
+                    </div>
+                    <h3>Social Media Marketing That Compounds</h3>
+                    <p>Content calendars, reels, captions, and paid campaigns that keep your brand visible between visits to your site — reported on every month.</p>
+                    <div class="bento-card-visual">
+                        <div class="mini-social">
+                            <div class="mini-social-thumb">
+                                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.4"/><path d="M21 16l-5.5-5.5-4 4-3-3-5.5 5.5"/></svg>
+                            </div>
+                            <div class="mini-social-stats">
+                                <div class="mini-social-stat">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7-4.2-9.3-8.4C1 8.7 3 5.5 6.3 5.5c2 0 3.4 1.1 3.9 2.4.5-1.3 2-2.4 3.9-2.4 3.3 0 5.3 3.2 3.6 6.6C19 16.3 12 20.5 12 20.5Z"/></svg>
+                                    2.4k likes
+                                </div>
+                                <div class="mini-social-stat">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H9l-4 3v-3H6a2 2 0 0 1-2-2V6Z"/></svg>
+                                    186 comments
+                                </div>
+                                <div class="mini-social-stat">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20V10M12 20V4M18 20v-7"/></svg>
+                                    12.3k reach
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 4: PRICING ===== -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-tag">Pricing</p>
+                <h2 class="section-title">Simple, transparent packages</h2>
+            </div>
+            <div class="toggle-wrap reveal">
+                <div class="toggle-container">
+                    <button class="toggle-btn" data-plan="monthly" id="toggleMonthly">Monthly</button>
+                    <button class="toggle-btn active" data-plan="yearly" id="toggleYearly">Yearly</button>
+                </div>
+                <span class="toggle-save visible" id="toggleSave">Save 25%</span>
+            </div>
+            <div class="pricing-grid">
+                <!-- Starter -->
+                <div class="card pricing-card reveal">
+                    <div class="pricing-plan-name">Starter</div>
+                    <div class="pricing-plan-desc">For brands starting with AI integration</div>
+                    <div class="pricing-amount">
+                        <span class="pricing-currency">$</span>
+                        <span class="pricing-value" data-monthly="300" data-yearly="225">225</span>
+                    </div>
+                    <p class="pricing-period">per month</p>
+                    <p class="pricing-billed yearly-active" data-monthly="Billed monthly" data-yearly="$2,700 billed annually">$2,700 billed annually</p>
+                    <a href="mailto:hello@yourdomain.com?subject=Starting%20with%20the%20Starter%20plan" class="btn-ghost">Get Started</a>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg viewBox="0 0 18 18" fill="none"><path d="M4 9l3.5 3.5L14 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            AI chatbot &amp; lead capture on your website
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 18 18" fill="none"><path d="M4 9l3.5 3.5L14 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            Trained on your FAQs &amp; products
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 18 18" fill="none"><path d="M4 9l3.5 3.5L14 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            Lead capture &amp; calendar booking
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 18 18" fill="none"><path d="M4 9l3.5 3.5L14 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            Email support
+                        </li>
+                    </ul>
+                </div>
+                <!-- Growth -->
+                <div class="card pricing-card featured reveal">
+                    <div class="pricing-plan-name">Growth</div>
+                    <div class="pricing-plan-desc">For brands ready for a full relaunch</div>
+                    <div class="pricing-amount">
+                        <span class="pricing-currency">$</span>
+                        <span class="pricing-value" data-monthly="1000" data-yearly="750">750</span>
+                    </div>
+                    <p class="pricing-period">per month</p>
+                    <p class="pricing-billed yearly-active" data-monthly="Billed monthly" data-yearly="$9,000 billed annually">$9,000 billed annually</p>
+                    <a href="mailto:hello@yourdomain.com?subject=Starting%20with%20the%20Growth%20plan" class="btn-acid">Get Started</a>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg viewBox="0 0 18 18" fill="none"><path d="M4 9l3.5 3.5L14 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            Everything in Starter
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 18 18" fill="none"><path d="M4 9l3.5 3.5L14 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            Full website revamp (up to 8 pages)
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 18 18" fill="none"><path d="M4 9l3.5 3.5L14 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            AI automations across WhatsApp, Instagram DM &amp; email
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 18 18" fill="none"><path d="M4 9l3.5 3.5L14 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            Priority support, live in 3 weeks
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 18 18" fill="none"><path d="M4 9l3.5 3.5L14 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            Monthly performance report
+                        </li>
+                    </ul>
+                </div>
+                <!-- Full Suite -->
+                <div class="card pricing-card reveal">
+                    <div class="pricing-plan-name">Full Suite</div>
+                    <div class="pricing-plan-desc">For brands that want it all, done for them</div>
+                    <div class="pricing-amount">
+                        <span class="pricing-currency">$</span>
+                        <span class="pricing-value" data-monthly="5000" data-yearly="3750">3750</span>
+                    </div>
+                    <p class="pricing-period">starts from / month</p>
+                    <p class="pricing-billed yearly-active" data-monthly="Billed monthly" data-yearly="$45,000 billed annually">$45,000 billed annually</p>
+                    <a href="mailto:hello@yourdomain.com?subject=Full%20Suite%20plan%20inquiry" class="btn-ghost">Talk to Sales</a>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg viewBox="0 0 18 18" fill="none"><path d="M4 9l3.5 3.5L14 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            Everything in Growth
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 18 18" fill="none"><path d="M4 9l3.5 3.5L14 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            Full social media management
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 18 18" fill="none"><path d="M4 9l3.5 3.5L14 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            Dedicated account manager
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 18 18" fill="none"><path d="M4 9l3.5 3.5L14 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            Custom integrations &amp; multi-location support
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 18 18" fill="none"><path d="M4 9l3.5 3.5L14 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            24/7 priority support
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 5: FAQ ===== -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-tag">FAQ</p>
+                <h2 class="section-title">Common questions, straight answers</h2>
+            </div>
+            <div class="faq-controls reveal">
+                <button class="faq-ctrl-btn" id="faqExpandAll">Expand All</button>
+                <button class="faq-ctrl-btn" id="faqCollapseAll">Collapse All</button>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item reveal">
+                    <button class="faq-question" aria-expanded="false">
+                        What's included in the free audit?
+                        <span class="faq-icon"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1v12M1 7h12" stroke="#111" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">We review your current site, AI readiness, and social presence, then send a short video breakdown of what's costing you leads. No strings attached, no credit card required.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question" aria-expanded="false">
+                        Can I add services later?
+                        <span class="faq-icon"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1v12M1 7h12" stroke="#111" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Yes. Start with just AI integration or a website, and add social media management (or vice versa) any time from your account. We prorate the difference for the rest of your billing cycle.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question" aria-expanded="false">
+                        What platforms does the AI work on?
+                        <span class="faq-icon"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1v12M1 7h12" stroke="#111" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Your AI runs on your website, WhatsApp, Instagram DMs, Facebook Messenger, and email out of the box — and can plug into your calendar or CRM to book calls and log leads automatically. Deeper integrations like Shopify, HubSpot, or a custom stack are available on the Full Suite plan.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question" aria-expanded="false">
+                        Is my data secure?
+                        <span class="faq-icon"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1v12M1 7h12" stroke="#111" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Absolutely. All customer conversations and website data are encrypted in transit and at rest. We never sell or share your data, and you can request a full export or deletion at any time.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question" aria-expanded="false">
+                        Do you offer onboarding support?
+                        <span class="faq-icon"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1v12M1 7h12" stroke="#111" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Every plan includes a kickoff call and a dedicated Slack or WhatsApp channel for your first 30 days. Growth and Full Suite clients get a dedicated account manager for the life of the engagement.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 6: CTA BANNER ===== -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-banner-inner reveal">
+                <p class="cta-banner-tag">Get started today</p>
+                <h2>Ready to grow while you sleep?</h2>
+                <p>Be one of the founding brands using Voltframe to capture more leads, look sharper online, and stay visible on social. Free audit, no obligation.</p>
+                <div class="cta-banner-actions">
+                    <a href="mailto:hello@yourdomain.com?subject=I%27d%20like%20a%20free%20audit" class="btn-acid">
+                        Discovery call
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                    <a href="mailto:hello@yourdomain.com?subject=Quick%20question" class="btn-dark-ghost">Talk to Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 7: FOOTER ===== -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#" class="nav-logo" aria-label="Voltframe Home">
+                        <span class="nav-logo-mark">
+                            <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3 8L7 4L13 8L7 12L3 8Z" fill="#111"/>
+                            </svg>
+                        </span>
+                        Voltframe
+                    </a>
+                    <p class="footer-brand-desc">AI integration, website revamps, and social media marketing — built together, not bolted on.</p>
+                </div>
+                <div>
+                    <h4 class="footer-col-title">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:hello@yourdomain.com?subject=I%27d%20like%20a%20free%20audit">Free Website Audit</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#engine">Services</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-col-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#faq">Help Center</a></li>
+                        <li><a href="mailto:hello@yourdomain.com?subject=Quick%20question">Contact Us</a></li>
+                        <li><a href="mailto:hello@yourdomain.com?subject=Let%27s%20book%20a%20call">Book a Call</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copy">&copy; 2026 Voltframe. All rights reserved. Design: </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Template JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
