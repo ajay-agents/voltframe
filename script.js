@@ -125,7 +125,7 @@ function showAuditThanks(name) {
 
     const sub = document.createElement('p');
     sub.className = 'audit-modal-sub';
-    sub.textContent = "Your email app should have opened with everything pre-filled — hit send and we'll reply within 24 hours with your 3 quick wins.";
+    sub.textContent = "We've got your details and will reply within 24 hours with your 3 quick wins.";
 
     const closeBtn = document.createElement('button');
     closeBtn.type = 'button';
@@ -150,6 +150,8 @@ document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && auditModal.classList.contains('open')) closeAuditModal();
 });
 
+const AUDIT_SHEET_URL = 'https://script.google.com/macros/s/AKfycbzoKJYeVUe8E5fyp6VU9siCTHQ78VFbUBPhDI-iBTg2iBohsNN4OtEY7GA_vQuDLbwbQQ/exec';
+
 auditModal.addEventListener('submit', (e) => {
     if (!e.target || e.target.id !== 'auditForm') return;
     e.preventDefault();
@@ -161,16 +163,11 @@ auditModal.addEventListener('submit', (e) => {
     const whatsapp     = (data.get('whatsapp') || '').trim();
     const businessType = data.get('businessType') || '';
 
-    const subject = `Free 10-Minute Business Audit — ${business}`;
-    const body = [
-        `Name: ${name}`,
-        `Business: ${business}`,
-        `Website: ${website}`,
-        `WhatsApp: ${whatsapp}`,
-        `Business type: ${businessType}`
-    ].join('\n');
-
-    window.location.href = `mailto:voltframe.enquiry@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    fetch(AUDIT_SHEET_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        body: JSON.stringify({ name, business, website, whatsapp, businessType })
+    }).catch(() => {});
 
     showAuditThanks(name);
 });
