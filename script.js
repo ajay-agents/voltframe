@@ -27,36 +27,6 @@ navLinks.querySelectorAll('a').forEach(link => {
     });
 });
 
-/* ===== Pricing Toggle ===== */
-const toggleMonthly = document.getElementById('toggleMonthly');
-const toggleYearly  = document.getElementById('toggleYearly');
-const toggleSave    = document.getElementById('toggleSave');
-const priceValues   = document.querySelectorAll('.pricing-value[data-monthly]');
-const billedTexts   = document.querySelectorAll('.pricing-billed[data-monthly]');
-
-function setPlan(plan) {
-    priceValues.forEach(el => {
-        el.textContent = el.dataset[plan];
-    });
-    billedTexts.forEach(el => {
-        el.textContent = el.dataset[plan];
-        el.classList.toggle('yearly-active', plan === 'yearly');
-    });
-
-    if (plan === 'yearly') {
-        toggleYearly.classList.add('active');
-        toggleMonthly.classList.remove('active');
-        toggleSave.classList.add('visible');
-    } else {
-        toggleMonthly.classList.add('active');
-        toggleYearly.classList.remove('active');
-        toggleSave.classList.remove('visible');
-    }
-}
-
-toggleMonthly.addEventListener('click', () => setPlan('monthly'));
-toggleYearly.addEventListener('click',  () => setPlan('yearly'));
-
 /* ===== FAQ Accordion ===== */
 function faqOpen(item) {
     const answer = item.querySelector('.faq-answer');
@@ -116,3 +86,91 @@ if (!prefersReduced) {
 } else {
     document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
 }
+
+/* ===== Free Audit Modal ===== */
+const auditModal         = document.getElementById('auditModal');
+const auditModalBackdrop = document.getElementById('auditModalBackdrop');
+const auditModalClose    = document.getElementById('auditModalClose');
+const auditModalBody     = document.getElementById('auditModalBody');
+const auditModalDefaultHTML = auditModalBody.innerHTML;
+let auditLastFocused = null;
+
+function openAuditModal() {
+    auditLastFocused = document.activeElement;
+    auditModal.classList.add('open');
+    auditModal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    const firstField = auditModal.querySelector('input, select');
+    if (firstField) firstField.focus();
+}
+
+function closeAuditModal() {
+    auditModal.classList.remove('open');
+    auditModal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    auditModalBody.innerHTML = auditModalDefaultHTML;
+    if (auditLastFocused) auditLastFocused.focus();
+}
+
+function showAuditThanks(name) {
+    auditModalBody.innerHTML = '';
+
+    const tag = document.createElement('p');
+    tag.className = 'audit-modal-tag';
+    tag.textContent = 'Request received';
+
+    const title = document.createElement('h3');
+    title.className = 'audit-modal-title';
+    title.textContent = name ? `Thanks, ${name}!` : 'Thanks!';
+
+    const sub = document.createElement('p');
+    sub.className = 'audit-modal-sub';
+    sub.textContent = "Your email app should have opened with everything pre-filled — hit send and we'll reply within 24 hours with your 3 quick wins.";
+
+    const closeBtn = document.createElement('button');
+    closeBtn.type = 'button';
+    closeBtn.className = 'btn-ghost';
+    closeBtn.textContent = 'Close';
+    closeBtn.addEventListener('click', closeAuditModal);
+
+    auditModalBody.append(tag, title, sub, closeBtn);
+}
+
+document.querySelectorAll('.js-audit-open').forEach(el => {
+    el.addEventListener('click', (e) => {
+        e.preventDefault();
+        openAuditModal();
+    });
+});
+
+auditModalClose.addEventListener('click', closeAuditModal);
+auditModalBackdrop.addEventListener('click', closeAuditModal);
+
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && auditModal.classList.contains('open')) closeAuditModal();
+});
+
+auditModal.addEventListener('submit', (e) => {
+    if (!e.target || e.target.id !== 'auditForm') return;
+    e.preventDefault();
+
+    const data        = new FormData(e.target);
+    const name         = (data.get('name') || '').trim();
+    const business     = (data.get('business') || '').trim();
+    const website      = (data.get('website') || '').trim() || 'Not provided';
+    const whatsapp     = (data.get('whatsapp') || '').trim();
+    const businessType = data.get('businessType') || '';
+
+    const subject = `Free 10-Minute Business Audit — ${business}`;
+    const body = [
+        `Name: ${name}`,
+        `Business: ${business}`,
+        `Website: ${website}`,
+        `WhatsApp: ${whatsapp}`,
+        `Business type: ${businessType}`
+    ].join('\n');
+
+    window.location.href = `mailto:voltframe.enquiry@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    showAuditThanks(name);
+});

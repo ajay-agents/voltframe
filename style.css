@@ -532,6 +532,14 @@ img {
     text-wrap: balance;
 }
 
+.section-sub {
+    font-size: 16px;
+    color: var(--text-muted);
+    max-width: 520px;
+    margin: 16px auto 0;
+    line-height: 1.6;
+}
+
 .bento-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -962,6 +970,186 @@ img {
     height: 18px;
     flex-shrink: 0;
     stroke: #22C55E;
+}
+
+.pricing-value-range {
+    font-size: 32px;
+}
+
+.pricing-note {
+    text-align: center;
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-top: 32px;
+}
+
+.pricing-note strong {
+    color: var(--text);
+}
+
+/* ===== FREE AUDIT MODAL ===== */
+.audit-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.audit-modal.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.audit-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(23, 20, 15, 0.55);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+}
+
+.audit-modal-dialog {
+    position: relative;
+    width: 100%;
+    max-width: 460px;
+    max-height: calc(100dvh - 48px);
+    overflow-y: auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    box-shadow: var(--shadow-lg);
+    padding: 40px 32px 32px;
+    transform: translateY(16px) scale(0.98);
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.audit-modal.open .audit-modal-dialog {
+    transform: translateY(0) scale(1);
+}
+
+.audit-modal-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.audit-modal-close:hover {
+    color: var(--text);
+    border-color: var(--text);
+}
+
+.audit-modal-close svg {
+    width: 14px;
+    height: 14px;
+}
+
+.audit-modal-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent-hover);
+    margin-bottom: 12px;
+}
+
+.audit-modal-title {
+    font-family: var(--font-display);
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.audit-modal-sub {
+    font-size: 14.5px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.audit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.audit-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.audit-field span {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.audit-field span em {
+    font-style: normal;
+    font-weight: 500;
+    color: var(--text-dim);
+}
+
+.audit-field input,
+.audit-field select {
+    width: 100%;
+    padding: 12px 14px;
+    font-family: inherit;
+    font-size: 14.5px;
+    color: var(--text);
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.audit-field input:focus,
+.audit-field select:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(201, 112, 26, 0.15);
+}
+
+.audit-field select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' stroke='%235E5848' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    padding-right: 36px;
+}
+
+.audit-form-submit {
+    width: 100%;
+    margin-top: 4px;
+}
+
+.audit-form-note {
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--text-dim);
 }
 
 /* ===== SECTION 7: FOOTER ===== */
@@ -1425,6 +1613,10 @@ img {
     .btn-dark-ghost {
         width: 100%;
         max-width: 300px;
+    }
+
+    .audit-modal-dialog {
+        padding: 32px 22px 24px;
     }
 }
 
